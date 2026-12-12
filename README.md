@@ -33,6 +33,4 @@ MIT
 
 ## Support
 
-<a href="https://buymeacoffee.com/YOUR_USERNAME" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a>
-
-Replace `YOUR_USERNAME` with your handle.
+If this saved you time, consider supporting development via GitHub Sponsors on your profile page — no Stripe/PayPal setup required.
